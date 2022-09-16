@@ -1,5 +1,7 @@
 # Main Configuration file for production 
-This project can be configured by editing `configuration.yml` and should follow yml formatting. Because we use Spring Boot, the number of properties is very large, so only especially useful ones, or custom ones relating to this project are included here. Other files also contain configuration, but these are in the project directory which represent default behaviors and "modify" the project which requires a rebuild even with 0 other code changes.
+This project can be configured by editing `configuration.yml` configuration.yml can exist anywhere on the host machine, but it must be mounted in the docker container at `/app/configuration.yml` and must follow yml formatting. 
+
+Because we use Spring Boot, the number of properties is very large, so only especially useful ones, or custom ones relating to this project are included here. Other files also contain configuration, but these are in the project directory which represent default behaviors and changes there "modify" the project which requires a rebuild even with 0 other code changes. Changes to `configuration.yml` do not require a rebuild, but do require a restart.
 
 
 # Configuration properties in configuration.yml
